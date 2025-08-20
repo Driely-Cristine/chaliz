@@ -1,0 +1,263 @@
+<html>
+    <head>
+        <meta charset-"utf-8">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cookie&family=Ephesis&family=Playwrite+HU:wght@100..400&display=swap" rel="stylesheet">
+        <title>Convite Liz</title>
+        <style>
+           .ephesis-regular {
+            font-family: "Ephesis", cursive;
+            font-weight: 400;
+            font-style: normal;
+            }
+            .playwrite-hu-<uniquifier> {
+            font-family: "Playwrite HU", cursive;
+            font-optical-sizing: auto;
+            font-weight: <weight>;
+            font-style: normal;
+            }
+            body {
+            color: rgb(249, 250, 251)
+                background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9jgdVelrTzskyVOIhIrDfXAQFnRqJmsjOmw&s')
+                background-repeat: no-repeat;
+                background-position: center center;
+                background-size: contain;
+            }
+            h1 {
+                color: rgb(200, 14, 144);
+                font-family: "Ephesis", cursive; 
+                font-size: 82px;
+                align-items: center;
+                display: flex;
+                justify-content: center;
+                text-shadow: 2px 2px 6px #fcfafc, 0 0 2px #fff;
+            }
+            .cavalo-h3 {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                gap: 8px
+                text-align: center;
+                font-size: 30px;
+            }
+            h3 {
+                color: rgb(223, 44, 154);
+                font-family: "Playwrite HU", cursive;
+                font-size: 26px;
+                text-shadow: 2px 2px 6px #fcfafc, 0 0 2px #fff;
+            }
+            .tartaruga-h4 {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                gap: 4px
+                text-align: center;
+            } 
+            .golfinho-h5 {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                gap: 4px
+                text-align: center;
+            }
+            h4 {
+                color: rgb(232, 29, 232);
+                font-family: "Playwrite HU", cursive;
+                font-size: 18px;
+                text-shadow: 2px 2px 6px #fcfafc, 0 0 2px #fff;
+            }
+            h5 {
+                color: rgb(180, 26, 180);
+                font-family: "Playwrite HU", cursive;
+                font-size: 22px;
+                text-shadow: 2px 2px 6px #fcfafc, 0 0 2px #fff;
+            }
+            img {border-radius: 10%;
+             display: block;
+             margin-left: auto;
+             margin-right: auto;
+            }
+            .box {
+            background: rgba(103, 3, 134, 0.8);
+            color: #2b0030;
+            border-radius: 20px;
+            box-shadow: 0 18px 24px rgba(91, 3, 83, 0.15);
+            max-width: 600px;
+            margin: 20px auto;
+            padding: 30px;
+            text-align: center;
+            background-image: url('https://media.istockphoto.com/id/1408518230/pt/foto/underwater-sea-deep-water-abyss-with-blue-sun-light.jpg?s=612x612&w=0&k=20&c=Pgj-9J6AJxjXete5LxETSfn7c6f2PDVcyi2jrD_uhNk=');
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;   
+            }
+            .caixa-de-confirmacao {
+            margin: 32px auto 0 auto;
+            max-width: 350px;
+            background: rgba(255,255,255,0.85);
+            color: #6d0080;
+            border-radius: 16px;
+            box-shadow: 0 2px 12px rgba(91, 3, 83, 0.10);
+            padding: 24px 16px;
+            text-align: center;
+            font-family: "Calibri", cursive;
+            font-size: 22px;
+            }
+            .caixa-de-confirmacao button {
+            margin: 20px 20px 0 10px;
+            padding: 8px 28px;
+            border-radius: 8px;
+            border: none;
+            background: #f131a4;
+            color: #fff;
+            font-size: 18px;
+            cursor: pointer;
+            transition: background 0.2s;
+            }
+            .caixa-de-confirmacao .nao-botao {
+            background: #6e027f;
+            color: #fff;
+            }
+.confirm-box button:hover {
+        background: #d35bd9;
+        </style>
+    </head>
+    <body>
+        <div class="box">
+
+            <h1>Chá da Liz</h1>
+            <div id="mensagem-convite">
+                <div class="cavalo-h3">
+                <img src="cavalo-marinho.png"alt="cavalo marinho" width="180">
+                <h3>Nossa peixinha <br>
+                está a caminho, <br>
+                e será uma alegria imensa <br>
+                celebrar com você.</h3> 
+                </div>
+                <div class="tartaruga-h4">
+                <h4>Dia 30 de agosto às 15h30 <br>
+                Nos espaços Gourmet 1 e 2 da  APCEF-PR <br>
+                Rua Capitão Leonidas Marques, nº 3020 <br>
+                Uberaba - Curitiba - PR </h4>
+                <img src="golfinho.png" alt="golfinho" width="240">
+                </div>
+                <div class="golfinho-h5">
+                <img src="tartaruga.png" alt="tartaruga marinha" width="180">
+                <h5> Sua presença é muito <br>
+                importante para nós,<br>
+                Confirme sua presença!</h5>
+                </div>
+                <div class="caixa-de-confirmacao">
+                    <span>Deseja confirmar sua presença?</span>
+                    <button onclick="confirmarPresenca()">
+                    <svg class="w-6 h-6 text-gray-800 dark:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
+                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 11c.889-.086 1.416-.543 2.156-1.057a22.323 22.323 0 0 0 3.958-5.084 1.6 1.6 0 0 1 .582-.628 1.549 1.549 0 0 1 1.466-.087c.205.095.388.233.537.406a1.64 1.64 0 0 1 .384 1.279l-1.388 4.114M7 11H4v6.5A1.5 1.5 0 0 0 5.5 19v0A1.5 1.5 0 0 0 7 17.5V11Zm6.5-1h4.915c.286 0 .372.014.626.15.254.135.472.332.637.572a1.874 1.874 0 0 1 .215 1.673l-2.098 6.4C17.538 19.52 17.368 20 16.12 20c-2.303 0-4.79-.943-6.67-1.475"/>
+                    </svg>
+                    Sim, estarei lá!</button>
+                    <button class="nao-botao" onclick="mostrarAgradecimento()">
+                    <svg class="w-6 h-6 text-gray-800 dark:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
+                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 13c-.889.086-1.416.543-2.156 1.057a22.322 22.322 0 0 0-3.958 5.084 1.6 1.6 0 0 1-.582.628 1.549 1.549 0 0 1-1.466.087 1.587 1.587 0 0 1-.537-.406 1.666 1.666 0 0 1-.384-1.279l1.389-4.114M17 13h3V6.5A1.5 1.5 0 0 0 18.5 5v0A1.5 1.5 0 0 0 17 6.5V13Zm-6.5 1H5.585c-.286 0-.372-.014-.626-.15a1.797 1.797 0 0 1-.637-.572 1.873 1.873 0 0 1-.215-1.673l2.098-6.4C6.462 4.48 6.632 4 7.88 4c2.302 0 4.79.943 6.67 1.475"/>
+                    </svg>
+                    Infelizmente não poderei ir.</button>            
+                <div id="agradecimento" style="display:none; margin: 24px auto; max-width: 400px; background: #e9e6fa; color: #6e027f; border-radius: 16px; box-shadow: 0 2px 12px rgb(91, 3, 83 , 0.10); padding: 24px 16px; text-align: center; font-family: 'Calibri', cursive; font-size: 22px;">
+                <strong> 
+                Lamentamos que não poderá participar conosco. <br>
+                Sentiremos sua falta! 💜 </strong>
+                </div>
+            </div>
+            </div>
+
+        <div id="modalCadastro" style="display:none; position:fixed; top:0; left:0; width:100vw; height:100vh; background:rgba(0,0,0,0.4); z-index:999; align-items:center; justify-content:center;">
+            <div style="background:#fff; padding:32px 24px; border-radius:16px; max-width:350px; margin:auto; box-shadow:0 2px 12px rgba(0,0,0,0.15); text-align:center; max-height:80vh; overflow-y:auto;">
+                <h3 style="color:#6d0080;">Cadastro de Convidados</h3>
+                <form id="formCadastro">
+                    <div id="camposConvidados">
+                        <div class="convidado">
+                            <input type="text" name="nome[]" placeholder="Nome completo" required style="width:90%;margin:8px 0;padding:8px;border-radius:6px;border:1px solid #ccc;"><br>
+                            <input type="text" name="cpf[]" placeholder="CPF" required style="width:90%;margin:8px 0;padding:8px;border-radius:6px;border:1px solid #ccc;" id="cpf-0"><br>
+                            <input type="number" name="idade[]" placeholder="Idade" required style="width:90%;margin:8px 0;padding:8px;border-radius:6px;border:1px solid #ccc;" id="idade-0" oninput="verificaIdade(this)"><br>
+                        </div>
+                    </div>
+                    <button type="button" onclick="adicionarConvidado()" style="background:#f131a4;color:#fff;padding:8px 24px;border:none;border-radius:8px;margin-top:12px;cursor:pointer;">Adicionar mais confirmados</button>
+                    <br>
+                    <button type="submit" style="background:#6d0080;color:#fff;padding:8px 24px;border:none;border-radius:8px;margin-top:12px;cursor:pointer;">Enviar</button>
+                    <button type="button" onclick="fecharModal()" style="background:#ccc;color:#333;padding:8px 24px;border:none;border-radius:8px;margin-top:12px;cursor:pointer;">Cancelar</button>
+                </form>
+        
+                <div id="cadastroSucesso" style="display:none; color:#6d0080; margin-top:12px;">Cadastro enviado com sucesso!</div>
+                </div>
+            </div>
+        </div>
+
+            <script>
+            function mostrarAgradecimento() {
+            document.getElementById('agradecimento').style.display = 'block';
+            }
+            function confirmarPresenca() {
+            document.getElementById('mensagem-convite').innerHTML = `
+            <div class="cavalo-h3">
+            <img src="cavalo-marinho.png" alt="cavalo marinho" width="180">
+            <h3>Que alegria! <br>
+            Sua presença está confirmada. <br>
+            Prepare-se para um momento especial!</h3>
+            </div>
+            <div class="tartaruga-h4">
+            <h4>Como a festa será em um clube, <br>
+            Precisamos fornecer à portaria nome completo e CPF <br>
+            de todos os convidados acima de 10 anos e <br>
+            Nome completo e idade dos menores de 10. </h4>
+            <img src="golfinho.png" alt="golfinho" width="240">
+            </div>
+            <div class="golfinho-h5">
+            <img src="tartaruga.png" alt="tartaruga marinha" width="180">
+            <button onclick="abrirModal()" style="margin-top:20px; background:#fff; color:#f131a4; padding:10px 24px; border-radius:8px; border:none; font-size:18px; cursor:pointer;">
+            Informar dados dos confirmados
+            </button>
+            <h5>Estamos ansiosos para te ver! 💜</h5>
+             </div>
+            `;
+            }
+            
+            function abrirModal() {
+            document.getElementById('modalCadastro').style.display = 'flex';
+            }
+            function fecharModal() {
+            document.getElementById('modalCadastro').style.display = 'none';
+            document.getElementById('cadastroSucesso').style.display = 'none';
+            }
+            document.getElementById('formCadastro').onsubmit = function(e) {
+            e.preventDefault();
+            document.getElementById('cadastroSucesso').style.display = 'block';
+            setTimeout(fecharModal, 2000);
+            };
+            function adicionarConvidado() {
+                const campos = document.getElementById('camposConvidados');
+                const index = campos.children.length;
+                const novo = document.createElement('div');
+                novo.className = 'convidado';
+                novo.innerHTML = `
+                    <hr style="margin:12px 0;">
+                    <input type="text" name="nome[]" placeholder="Nome completo" required style="width:90%;margin:8px 0;padding:8px;border-radius:6px;border:1px solid #ccc;"><br>
+                    <input type="text" name="cpf[]" placeholder="CPF" required style="width:90%;margin:8px 0;padding:8px;border-radius:6px;border:1px solid #ccc;" id="cpf-${index}"><br>
+                    <input type="number" name="idade[]" placeholder="Idade" required style="width:90%;margin:8px 0;padding:8px;border-radius:6px;border:1px solid #ccc;" id="idade-${index}" oninput="verificaIdade(this)"><br>
+                `;
+                campos.appendChild(novo);
+                }
+            function verificaIdade(input) {
+                const index = input.id.split('-')[1];
+                const cpfInput = document.getElementById('cpf-' + index);
+                if (input.value && parseInt(input.value) < 10) {
+                    cpfInput.required = false;
+                    cpfInput.disabled = true;
+                    cpfInput.value = '';
+                    cpfInput.placeholder = 'CPF não necessário para menores de 10';
+                } else {
+                    cpfInput.required = true;
+                    cpfInput.disabled = false;
+                    cpfInput.placeholder = 'CPF';
+                }
+            }
+            </script>
+        </body>s
+    </html>
